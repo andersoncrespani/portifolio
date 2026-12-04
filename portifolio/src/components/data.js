@@ -61,4 +61,13 @@ export const projetos = [
     tecnologias: ["Python", "FastAPI", "PostgreSQL"],
     link: "https://github.com/andersoncrespani/backend-python",
   },
+
+  {
+    id: "05",
+    titulo: "macro inspirado no tiny task feito em c++",
+    descricao:
+      "Gravador de macros portátil em .exe único para repetir movimentos de mouse, cliques e teclado em loop, com atalhos globais, macros nomeadas e suporte a Raw Input para jogos 3D.",
+    tecnologias: ["C++", "Windows API", "Raw Input"],
+    link: "https://github.com/andersoncrespani/Mimic#recursos"
+  }
 ];
