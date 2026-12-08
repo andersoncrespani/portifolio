@@ -8,7 +8,7 @@ export default function Certificados() {
                 </h2>
                 <div className="certificados-container">
                     <div className="certificado">
-                        <img className="certificado-imagem" src="../public/certificadomaisprati.png" alt="Certificado de conclusão do curso de desenvolvedor fullstack" />
+                        <img className="certificado-imagem" src="/certificadomaisprati.png" alt="Certificado de conclusão do curso de desenvolvedor fullstack" />
 
                     </div>
                 </div>
