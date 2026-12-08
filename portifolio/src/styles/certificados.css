@@ -1,0 +1,42 @@
+.certificados-titulo{
+    display: flex;
+  font-family: var(--mono);
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 36px;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid var(--linha)
+  
+}
+
+.div-certificados{
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 70px 6%;
+
+}
+.certificados-titulo span {
+  color: var(--ciano);
+  margin-right: 16px;
+  display: flex;
+  align-items:flex-start;
+  justify-content: flex-start;
+}
+.certificados-titulo {
+  margin-right: 8px;
+  display: flex;
+  align-items:flex-start;
+  justify-content: flex-start;
+}
+
+.certificado-imagem {
+    align-self: center;
+    justify-self: center;
+  display: grid;
+  grid-template-columns: 48px 1fr auto;
+  gap: 16px;
+  padding: 26px 0;
+  border-bottom: 1px solid var(--linha);
+  max-width: 560px;
+}

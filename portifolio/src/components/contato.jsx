@@ -17,7 +17,7 @@ export default function Contato() {
   return (
     <section id="contato" className="secao contato">
       <h2 className="secao-titulo">
-        <span>04</span> contato
+        <span>05</span> contato
       </h2>
       <p className="contato-texto">
         Se quiser trocar uma ideia ou falar de algum projeto, é só chamar.

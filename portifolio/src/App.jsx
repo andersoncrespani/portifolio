@@ -4,6 +4,7 @@ import Sobre from "./components/sobre";
 import Habilidades from "./components/habilidades";
 import Projetos from "./components/projetos";
 import Contato from "./components/contato";
+import Certificados from "./components/certificados";
 import "./styles/styles.css";
 
 export default function App() {
@@ -15,6 +16,7 @@ export default function App() {
         <Sobre />
         <Habilidades />
         <Projetos />
+        <Certificados />
         <Contato />
       </main>
     </>
