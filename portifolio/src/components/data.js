@@ -9,9 +9,10 @@ export const perfil = {
 };
 
 export const sobre = [
-  "sou um desenvolvedor full stack gosto de entender a lógica por trás de cada coisa que construo, não só fazer funcionar.",
-  "Hoje divido o tempo entre interfaces em React e a parte de servidor com Python e Java, sempre com banco de dados PostgreSQL no meio.",
-  "Aprendo fazendo: cada projeto abaixo nasceu de uma dúvida que eu quis resolver na prática.",
+  "Me chamo Anderson e moro no Rio Grande do Sul. Descobri a programação no meu segundo ano do ensino médio. Depois disso, no terceiro ano, fui pesquisando mais e descobrindo outras linguagens. Quando terminei o ensino médio, minha dinda me recomendou o curso da +Prati. Eu, que já tinha curiosidade por programação, fiz a turma preparatória da +Prati, que serviu apenas para me preparar para a prova de admissão e para o primeiro módulo do curso. O preparatório foi tranquilo porque era o básico. Fui aprovado na prova e comecei o curso, que foi bem desafiador, pois havia muita coisa que eu não conhecia. Pensei muitas vezes em desistir, mas tinha força de vontade para continuar, e curiosidade também.",
+  "Ao longo do curso, enfrentei muitos desafios e problemas, tanto pessoais quanto do curso, e quase larguei tudo. Mas eu disse a mim mesmo: não, agora eu vou terminar.",
+  "No fim do curso, havia o projeto final. Eu nunca tinha participado de um projeto em equipe e achei que seria bem difícil, pois cada pessoa tem o seu jeito de programar, mas na verdade foi muito tranquilo. Outro desafio foi fazer um projeto com pessoas que eu nem conhecia. No começo do projeto, duas pessoas do nosso grupo saíram por motivos pessoais, então fizemos o projeto com o tempo apertado e com pouca gente, mas foi uma experiência muito boa. As reuniões eram bem legais, e eu era o mais novo do grupo: tinha 18 anos, enquanto meus colegas tinham em média 26. Tivemos perrengues, mas superamos todos e conseguimos apresentar o projeto dentro do limite de tempo. Tínhamos 4 minutos para apresentar e batemos exatamente 4 minutos, nem mais, nem menos. Treinei a minha parte da apresentação até quase ficar sem voz, mas para mim foi muito gratificante terminar esse curso, pois no começo eu quase desisti, e agora penso: o que teria acontecido se eu tivesse desistido?",
+  "Bom, obrigado, +Prati! E obrigado, Trindtech!",
 ];
 
 export const linguagens = [
