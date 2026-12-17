@@ -79,5 +79,14 @@ export const projetos = [
       "Página de vendas responsiva com catálogo de produtos, pedidos direto pelo WhatsApp e componentes separados para facilitar a manutenção.",
     tecnologias: ["React", "Vite", "JavaScript", "CSS"],
     link: "https://github.com/andersoncrespani/landing-page-trico"
+    },
+
+     {
+    id: "07",
+    titulo: "landing page para churrascaria",
+    descricao:
+      "Site demonstrativo e responsivo com banner em destaque, cardápio com fotos, reserva de mesa pelo WhatsApp, horários e rota até o restaurante pelo Google Maps.",
+    tecnologias: ["React", "Vite", "JavaScript", "CSS"],
+    link: "https://github.com/andersoncrespani/churrascaria"
     }
 ];
