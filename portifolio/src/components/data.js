@@ -70,5 +70,14 @@ export const projetos = [
       "Gravador de macros portátil em .exe único para repetir movimentos de mouse, cliques e teclado em loop, com atalhos globais, macros nomeadas e suporte a Raw Input para jogos 3D.",
     tecnologias: ["C++", "Windows API", "Raw Input"],
     link: "https://github.com/andersoncrespani/Mimic"
-  }
+  },
+
+    {
+    id: "06",
+    titulo: "landing page para loja de tricô feita em react",
+    descricao:
+      "Página de vendas responsiva com catálogo de produtos, pedidos direto pelo WhatsApp e componentes separados para facilitar a manutenção.",
+    tecnologias: ["React", "Vite", "JavaScript", "CSS"],
+    link: "https://github.com/andersoncrespani/landing-page-trico"
+    }
 ];
